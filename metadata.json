@@ -1,0 +1,6 @@
+{
+  "name": "AuditTrailDB",
+  "description": "SQL Schema Diff, Drift Checker, and Query Risk Analyzer for MySQL DDL files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
